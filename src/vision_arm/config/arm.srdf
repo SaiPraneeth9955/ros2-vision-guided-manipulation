@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<robot name="vision_arm">
+  <group name="arm"><chain base_link="base_link" tip_link="tool"/></group>
+  <group name="fingers">
+    <joint name="left_finger_joint"/><joint name="right_finger_joint"/>
+  </group>
+  <end_effector name="gripper" parent_link="wrist_tool" group="fingers" parent_group="arm"/>
+  <group_state name="home" group="arm">
+    <joint name="joint_1" value="0"/><joint name="joint_2" value="-.9"/>
+    <joint name="joint_3" value="1.7"/><joint name="joint_4" value="0"/>
+    <joint name="joint_5" value="-.8"/><joint name="joint_6" value="0"/>
+  </group_state>
+  <disable_collisions link1="base_link" link2="shoulder" reason="Adjacent"/>
+  <disable_collisions link1="shoulder" link2="upper_arm" reason="Adjacent"/>
+  <disable_collisions link1="upper_arm" link2="forearm" reason="Adjacent"/>
+  <disable_collisions link1="forearm" link2="wrist_roll" reason="Adjacent"/>
+  <disable_collisions link1="wrist_roll" link2="wrist_pitch" reason="Adjacent"/>
+  <disable_collisions link1="wrist_pitch" link2="wrist_tool" reason="Adjacent"/>
+  <disable_collisions link1="wrist_tool" link2="left_finger" reason="Adjacent"/>
+  <disable_collisions link1="wrist_tool" link2="right_finger" reason="Adjacent"/>
+</robot>

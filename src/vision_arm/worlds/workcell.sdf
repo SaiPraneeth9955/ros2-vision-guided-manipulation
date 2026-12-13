@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="workcell">
+    <physics name="fast" type="ignored">
+      <max_step_size>0.002</max_step_size><real_time_factor>1</real_time_factor>
+    </physics>
+    <gravity>0 0 -9.81</gravity>
+    <scene><ambient>.65 .65 .65 1</ambient><background>.24 .29 .35 1</background><shadows>false</shadows></scene>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors"><render_engine>ogre2</render_engine></plugin>
+    <light name="work_light" type="directional">
+      <pose>0 0 3 0 0 0</pose><direction>-.4 .25 -1</direction>
+      <diffuse>.8 .8 .8 1</diffuse><specular>.12 .12 .12 1</specular>
+    </light>
+    <model name="floor">
+      <static>true</static><pose>0 0 -.035 0 0 0</pose>
+      <link name="link">
+        <collision name="floor"><geometry><box><size>4 4 .07</size></box></geometry></collision>
+        <visual name="floor_visual"><geometry><box><size>4 4 .07</size></box></geometry><material><diffuse>.30 .34 .40 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="table">
+      <static>true</static><pose>.46 0 .135 0 0 0</pose>
+      <link name="link">
+        <collision name="top"><geometry><box><size>.56 .78 .27</size></box></geometry></collision>
+        <visual name="top_visual"><geometry><box><size>.56 .78 .27</size></box></geometry><material><diffuse>.53 .57 .63 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name="placement_marker">
+      <static>true</static><pose>.47 .22 .2705 0 0 0</pose>
+      <link name="link">
+        <visual name="marker"><geometry><box><size>.13 .13 .001</size></box></geometry>
+          <material><ambient>.06 .43 .33 1</ambient><diffuse>.08 .53 .39 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <!-- optional_obstacle -->
+    <model name="target_cube">
+      <pose>0.46 -0.16 .296 0 0 0</pose>
+      <link name="cube">
+        <inertial><mass>.055</mass><inertia><ixx>.00002292</ixx><iyy>.00002292</iyy><izz>.00002292</izz></inertia></inertial>
+        <collision name="body">
+          <geometry><box><size>.05 .05 .05</size></box></geometry>
+          <surface><friction><ode><mu>1.35</mu><mu2>1.35</mu2></ode></friction></surface>
+        </collision>
+        <visual name="body_visual"><geometry><box><size>.05 .05 .05</size></box></geometry>
+          <material><ambient>.76 .015 .025 1</ambient><diffuse>.91 .022 .035 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="overhead">
+      <static>true</static><pose>.48 0 1.18 0 1.5707963267948966 0</pose>
+      <link name="camera_link">
+        <sensor name="rgbd" type="rgbd_camera">
+          <topic>/camera</topic><gz_frame_id>camera_optical_frame</gz_frame_id>
+          <update_rate>15</update_rate><always_on>true</always_on>
+          <camera>
+            <horizontal_fov>1.10</horizontal_fov>
+            <image><width>320</width><height>240</height><format>R8G8B8</format></image>
+            <clip><near>.08</near><far>2.5</far></clip>
+          </camera>
+        </sensor>
+      </link>
+    </model>
+  </world>
+</sdf>

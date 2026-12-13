@@ -1,0 +1,10 @@
+{"wall_s": 568.00568818, "state": "idle"}
+{"wall_s": 573.148107371, "state": "running"}
+{"wall_s": 573.235304723, "state": "detect"}
+{"wall_s": 573.26059417, "state": "open"}
+{"wall_s": 574.112598942, "state": "approach"}
+{"wall_s": 577.092859399, "state": "descend"}
+{"wall_s": 579.646244583, "state": "grasp"}
+{"wall_s": 580.497252005, "state": "lift"}
+{"wall_s": 583.050629367, "state": "carry"}
+{"wall_s": 584.795739917, "state": "failed: carry: Finger aperture is inconsistent with a centered grasp"}

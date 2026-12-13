@@ -1,0 +1,1208 @@
+{
+  "numerical": {
+    "fk_max_m": 0.0,
+    "fk_max_rad": 2.77555756156e-17,
+    "jacobian_max_abs": 1.96394595031e-10,
+    "gravity_peak_nm": {
+      "n": 48,
+      "median": 8.587639842165,
+      "max": 12.7840977,
+      "p95": 12.7840977
+    },
+    "dynamic_peak_nm": {
+      "n": 48,
+      "median": 8.357357692259999,
+      "max": 12.3400673397,
+      "p95": 12.336026687415
+    },
+    "max_effort_ratio": 0.13711185933,
+    "ik": {
+      "near": {
+        "attempts": 48,
+        "solved": 48,
+        "kdl_solved_in_joint_limits": 48,
+        "wall_us": {
+          "n": 48,
+          "median": 17.945999999999998,
+          "max": 117.861,
+          "p95": 73.36959999999999
+        },
+        "position_m": {
+          "n": 48,
+          "median": 2.8724025660350003e-05,
+          "max": 9.99628342727e-05,
+          "p95": 9.893676966909e-05
+        },
+        "orientation_rad": {
+          "n": 48,
+          "median": 9.880545315965e-06,
+          "max": 0.000182668188823,
+          "p95": 0.0001626855985404
+        }
+      },
+      "home": {
+        "attempts": 48,
+        "solved": 29,
+        "kdl_solved_in_joint_limits": 46,
+        "wall_us": {
+          "n": 48,
+          "median": 93.237,
+          "max": 906.792,
+          "p95": 170.8432
+        },
+        "position_m": {
+          "n": 29,
+          "median": 1.83748265393e-05,
+          "max": 9.98739102561e-05,
+          "p95": 9.977800915504e-05
+        },
+        "orientation_rad": {
+          "n": 29,
+          "median": 3.22087195244e-06,
+          "max": 0.000187520403596,
+          "p95": 0.00011049761252448001
+        }
+      },
+      "unreachable": {
+        "attempts": 3,
+        "solved": 0,
+        "kdl_solved_in_joint_limits": null,
+        "wall_us": {
+          "n": 3,
+          "median": 455.032,
+          "max": 481.618
+        },
+        "position_m": {},
+        "orientation_rad": {}
+      }
+    },
+    "optimization": [
+      {
+        "path": "baseline",
+        "length_rad": "2.29693",
+        "duration_s": "4.96186",
+        "curvature_rad2": "0.7275",
+        "jerk_energy_rad2_s5": "318.813",
+        "peak_rad_s": "0.88972",
+        "peak_rad_s2": "2",
+        "wall_us": "0"
+      },
+      {
+        "path": "optimized",
+        "length_rad": "1.7759",
+        "duration_s": "4.29702",
+        "curvature_rad2": "0.0997454",
+        "jerk_energy_rad2_s5": "397.177",
+        "peak_rad_s": "0.720278",
+        "peak_rad_s2": "2",
+        "wall_us": "47.013"
+      }
+    ]
+  },
+  "trials": {
+    "camera_far": {
+      "status": "camera_probe",
+      "elapsed_wall_s": 10.683242049,
+      "frames": 134,
+      "joint_messages": 0,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.56,
+          0.14,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.56,
+          0.14,
+          0.2949990841954761
+        ]
+      },
+      "detected": 133,
+      "camera_processing_ms": {
+        "n": 134,
+        "median": 1.8683164999941937,
+        "max": 8.640829999990274,
+        "p95": 2.465208749990211
+      },
+      "localization_m": {
+        "n": 133,
+        "median": 0.0016385367818467261,
+        "max": 0.001753784036542496,
+        "p95": 0.0016385367818467264
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      }
+    },
+    "camera_nominal": {
+      "status": "camera_probe",
+      "elapsed_wall_s": 10.690391233,
+      "frames": 129,
+      "joint_messages": 0,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "detected": 128,
+      "camera_processing_ms": {
+        "n": 129,
+        "median": 1.5537929999993594,
+        "max": 6.514928000001419,
+        "p95": 1.8389327999997818
+      },
+      "localization_m": {
+        "n": 128,
+        "median": 0.005150881981537239,
+        "max": 0.005150881981537239,
+        "p95": 0.005150881981537239
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      }
+    },
+    "camera_offset": {
+      "status": "camera_probe",
+      "elapsed_wall_s": 10.722268780999997,
+      "frames": 130,
+      "joint_messages": 0,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.4,
+          -0.235,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.4,
+          -0.235,
+          0.2949990841954761
+        ]
+      },
+      "detected": 129,
+      "camera_processing_ms": {
+        "n": 130,
+        "median": 1.578136000006225,
+        "max": 5.726073000005272,
+        "p95": 2.005764800014731
+      },
+      "localization_m": {
+        "n": 129,
+        "median": 0.007863054775231379,
+        "max": 0.007863054775231379,
+        "p95": 0.007863054775231379
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      }
+    },
+    "camera_recheck": {
+      "status": "camera_probe",
+      "elapsed_wall_s": 10.723632809000037,
+      "frames": 130,
+      "joint_messages": 0,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "detected": 129,
+      "camera_processing_ms": {
+        "n": 130,
+        "median": 1.5520775000368303,
+        "max": 5.171614999881058,
+        "p95": 1.813098900129262
+      },
+      "localization_m": {
+        "n": 129,
+        "median": 0.005150881981537239,
+        "max": 0.005150881981537239,
+        "p95": 0.005150881981537239
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      }
+    },
+    "demo/visual_trial": {
+      "status": "succeeded",
+      "elapsed_wall_s": 34.76757190600006,
+      "frames": 406,
+      "joint_messages": 2708,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46842935035031913,
+          0.2233067348986661,
+          0.29499918314756
+        ]
+      },
+      "detected": 146,
+      "camera_processing_ms": {
+        "n": 406,
+        "median": 1.1009305000015956,
+        "max": 9.303525999939666,
+        "p95": 3.379916250082715
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 3,
+      "planning_successes": 3,
+      "planning_wall_ms": {
+        "n": 3,
+        "median": 18.166999,
+        "max": 26.137842
+      },
+      "optimization_wall_ms": {
+        "n": 7,
+        "median": 0.517338,
+        "max": 4.33378
+      },
+      "command_sim_s": 20.66312,
+      "tracking_stages": 7,
+      "max_tracking_rmse_rad": 0.000597876,
+      "max_endpoint_joint_error_rad": 4.4863e-12,
+      "max_endpoint_tcp_error_m": 1.41757e-12,
+      "joint_feedback_period_sim_s": {
+        "n": 2707,
+        "median": 0.009999999999999787,
+        "max": 0.15800000000000036,
+        "p95": 0.012000000000000455
+      }
+    },
+    "grasp_recheck/obstacle": {
+      "status": "succeeded",
+      "elapsed_wall_s": 32.21867079899994,
+      "frames": 418,
+      "joint_messages": 2778,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.51,
+          -0.15,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46898076425410296,
+          0.22576715753521087,
+          0.29499987401605593
+        ]
+      },
+      "detected": 138,
+      "camera_processing_ms": {
+        "n": 418,
+        "median": 0.6935029999795006,
+        "max": 8.015581000108796,
+        "p95": 1.9928854000340834
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 3,
+      "planning_successes": 3,
+      "planning_wall_ms": {
+        "n": 3,
+        "median": 20.236619,
+        "max": 21.475475
+      },
+      "optimization_wall_ms": {
+        "n": 7,
+        "median": 0.444343,
+        "max": 2.92002
+      },
+      "command_sim_s": 20.57315,
+      "tracking_stages": 7,
+      "max_tracking_rmse_rad": 0.000582021,
+      "max_endpoint_joint_error_rad": 1.58186e-06,
+      "max_endpoint_tcp_error_m": 7.59075e-07,
+      "joint_feedback_period_sim_s": {
+        "n": 2777,
+        "median": 0.009999999999999787,
+        "max": 0.08999999999999986,
+        "p95": 0.012000000000000455
+      }
+    },
+    "visual/visual_trial": {
+      "status": "succeeded",
+      "elapsed_wall_s": 34.56555211999989,
+      "frames": 443,
+      "joint_messages": 2819,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46842866670555133,
+          0.22422593292648102,
+          0.2949998665157433
+        ]
+      },
+      "detected": 167,
+      "camera_processing_ms": {
+        "n": 443,
+        "median": 1.123551999967276,
+        "max": 8.74168899997585,
+        "p95": 3.412684299917146
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 3,
+      "planning_successes": 3,
+      "planning_wall_ms": {
+        "n": 3,
+        "median": 21.589874,
+        "max": 21.820507
+      },
+      "optimization_wall_ms": {
+        "n": 7,
+        "median": 0.515009,
+        "max": 4.55131
+      },
+      "command_sim_s": 20.66263,
+      "tracking_stages": 7,
+      "max_tracking_rmse_rad": 0.000465595,
+      "max_endpoint_joint_error_rad": 4.48619e-12,
+      "max_endpoint_tcp_error_m": 1.41832e-12,
+      "joint_feedback_period_sim_s": {
+        "n": 2818,
+        "median": 0.009999999999999787,
+        "max": 0.16000000000000014,
+        "p95": 0.012000000000000455
+      }
+    },
+    "visual_final/visual_trial": {
+      "status": "failed: carry: Finger aperture is inconsistent with retaining the cube",
+      "elapsed_wall_s": 24.473665564000157,
+      "frames": 266,
+      "joint_messages": 1931,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.468409565982475,
+          0.22315236626580487,
+          0.4510065712485151
+        ]
+      },
+      "detected": 108,
+      "camera_processing_ms": {
+        "n": 266,
+        "median": 1.0388550000470786,
+        "max": 7.559596000191959,
+        "p95": 3.194721750048757
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 2,
+      "planning_successes": 2,
+      "planning_wall_ms": {
+        "n": 2,
+        "median": 15.9243445,
+        "max": 17.774467
+      },
+      "optimization_wall_ms": {
+        "n": 4,
+        "median": 0.7534124999999999,
+        "max": 4.21641
+      },
+      "command_sim_s": 11.54929,
+      "tracking_stages": 4,
+      "max_tracking_rmse_rad": 0.000521469,
+      "max_endpoint_joint_error_rad": 3.22386e-08,
+      "max_endpoint_tcp_error_m": 1.67763e-08,
+      "joint_feedback_period_sim_s": {
+        "n": 1929,
+        "median": 0.009999999999999787,
+        "max": 0.3420000000000001,
+        "p95": 0.012000000000000455
+      }
+    },
+    "visual_framed/visual_trial": {
+      "status": "succeeded",
+      "elapsed_wall_s": 34.618670425999994,
+      "frames": 500,
+      "joint_messages": 3424,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.4684285134174537,
+          0.2277056298884781,
+          0.29499957326215015
+        ]
+      },
+      "detected": 228,
+      "camera_processing_ms": {
+        "n": 500,
+        "median": 1.2203835000264007,
+        "max": 4.730722999966019,
+        "p95": 3.0959472500853735
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 3,
+      "planning_successes": 3,
+      "planning_wall_ms": {
+        "n": 3,
+        "median": 25.184752,
+        "max": 30.808855
+      },
+      "optimization_wall_ms": {
+        "n": 7,
+        "median": 0.443106,
+        "max": 4.50585
+      },
+      "command_sim_s": 20.66283,
+      "tracking_stages": 7,
+      "max_tracking_rmse_rad": 0.000438271,
+      "max_endpoint_joint_error_rad": 4.48597e-12,
+      "max_endpoint_tcp_error_m": 1.42106e-12,
+      "joint_feedback_period_sim_s": {
+        "n": 3423,
+        "median": 0.009999999999999787,
+        "max": 0.15199999999999925,
+        "p95": 0.012000000000000455
+      }
+    },
+    "workcell/missing_perception": {
+      "status": "failed: detect: Timed out waiting for a fresh camera detection",
+      "elapsed_wall_s": 20.759797300999935,
+      "frames": 0,
+      "joint_messages": 1598,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "detected": 0,
+      "camera_processing_ms": {}
+    },
+    "workcell/nominal": {
+      "status": "succeeded",
+      "elapsed_wall_s": 33.36850209700003,
+      "frames": 429,
+      "joint_messages": 2818,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46842693357043697,
+          0.22081992011425766,
+          0.2949998977175282
+        ]
+      },
+      "detected": 151,
+      "camera_processing_ms": {
+        "n": 429,
+        "median": 0.6876490000422564,
+        "max": 5.562279000059789,
+        "p95": 1.8183159999807685
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 3,
+      "planning_successes": 3,
+      "planning_wall_ms": {
+        "n": 3,
+        "median": 21.33366,
+        "max": 22.593217
+      },
+      "optimization_wall_ms": {
+        "n": 7,
+        "median": 0.244787,
+        "max": 3.3943
+      },
+      "command_sim_s": 20.662570000000002,
+      "tracking_stages": 7,
+      "max_tracking_rmse_rad": 0.000537568,
+      "max_endpoint_joint_error_rad": 1.73566e-06,
+      "max_endpoint_tcp_error_m": 8.33348e-07,
+      "joint_feedback_period_sim_s": {
+        "n": 2817,
+        "median": 0.009999999999999787,
+        "max": 0.3400000000000003,
+        "p95": 0.012000000000000455
+      }
+    },
+    "workcell/obstacle": {
+      "status": "succeeded",
+      "elapsed_wall_s": 32.56333619500003,
+      "frames": 424,
+      "joint_messages": 2817,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.51,
+          -0.15,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.4689823474168894,
+          0.22564938118410816,
+          0.29499986772421166
+        ]
+      },
+      "detected": 145,
+      "camera_processing_ms": {
+        "n": 424,
+        "median": 0.6729094999400331,
+        "max": 5.367086999967796,
+        "p95": 1.84664265000265
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 3,
+      "planning_successes": 3,
+      "planning_wall_ms": {
+        "n": 3,
+        "median": 17.37329,
+        "max": 20.11281
+      },
+      "optimization_wall_ms": {
+        "n": 7,
+        "median": 0.277153,
+        "max": 3.00563
+      },
+      "command_sim_s": 20.57322,
+      "tracking_stages": 7,
+      "max_tracking_rmse_rad": 0.000431926,
+      "max_endpoint_joint_error_rad": 1.42763e-06,
+      "max_endpoint_tcp_error_m": 6.85137e-07,
+      "joint_feedback_period_sim_s": {
+        "n": 2816,
+        "median": 0.009999999999999787,
+        "max": 0.08000000000000007,
+        "p95": 0.012000000000000455
+      }
+    },
+    "workcell/offset": {
+      "status": "succeeded",
+      "elapsed_wall_s": 32.885635742999966,
+      "frames": 429,
+      "joint_messages": 2849,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.4,
+          -0.235,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.4674703844934127,
+          0.22779619718809002,
+          0.29499985187123445
+        ]
+      },
+      "detected": 165,
+      "camera_processing_ms": {
+        "n": 429,
+        "median": 0.6979909999245137,
+        "max": 5.2720030000728,
+        "p95": 1.803436000000147
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 3,
+      "planning_successes": 3,
+      "planning_wall_ms": {
+        "n": 3,
+        "median": 19.161675,
+        "max": 22.509675
+      },
+      "optimization_wall_ms": {
+        "n": 7,
+        "median": 0.243884,
+        "max": 3.41709
+      },
+      "command_sim_s": 21.05671,
+      "tracking_stages": 7,
+      "max_tracking_rmse_rad": 0.000425186,
+      "max_endpoint_joint_error_rad": 6.15926e-08,
+      "max_endpoint_tcp_error_m": 9.48654e-09,
+      "joint_feedback_period_sim_s": {
+        "n": 2848,
+        "median": 0.009999999999999787,
+        "max": 0.1080000000000001,
+        "p95": 0.012000000000000455
+      }
+    },
+    "workcell/out_of_region": {
+      "status": "failed: detect: Perceived cube is outside the configured pick region",
+      "elapsed_wall_s": 8.801992230999986,
+      "frames": 67,
+      "joint_messages": 437,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.69,
+          -0.23,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.69,
+          -0.23,
+          0.2949990841954761
+        ]
+      },
+      "detected": 66,
+      "camera_processing_ms": {
+        "n": 67,
+        "median": 1.6469229999529489,
+        "max": 5.939834000059818,
+        "p95": 2.142330599986053
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      }
+    },
+    "workcell_debug/nominal": {
+      "status": "failed: initialize: Controller or planning scene unavailable",
+      "elapsed_wall_s": 49.73727681899999,
+      "frames": 678,
+      "joint_messages": 4510,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "detected": 677,
+      "camera_processing_ms": {
+        "n": 678,
+        "median": 1.6370599999788737,
+        "max": 5.775688000028367,
+        "p95": 1.9860789999682993
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      }
+    },
+    "workcell_final/missing_perception": {
+      "status": "failed: detect: Timed out waiting for a fresh camera detection",
+      "elapsed_wall_s": 20.73500732299999,
+      "frames": 0,
+      "joint_messages": 1636,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "detected": 0,
+      "camera_processing_ms": {}
+    },
+    "workcell_final/nominal": {
+      "status": "succeeded",
+      "elapsed_wall_s": 32.348273714000015,
+      "frames": 421,
+      "joint_messages": 2798,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.4684270566287076,
+          0.21952490694599835,
+          0.2949993337983526
+        ]
+      },
+      "detected": 145,
+      "camera_processing_ms": {
+        "n": 421,
+        "median": 0.7312790000923997,
+        "max": 5.954164000058881,
+        "p95": 1.9268089999968652
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 3,
+      "planning_successes": 3,
+      "planning_wall_ms": {
+        "n": 3,
+        "median": 16.17143,
+        "max": 19.546495
+      },
+      "optimization_wall_ms": {
+        "n": 7,
+        "median": 0.409253,
+        "max": 2.8954
+      },
+      "command_sim_s": 20.66216,
+      "tracking_stages": 7,
+      "max_tracking_rmse_rad": 0.000500815,
+      "max_endpoint_joint_error_rad": 1.75047e-06,
+      "max_endpoint_tcp_error_m": 8.40478e-07,
+      "joint_feedback_period_sim_s": {
+        "n": 2797,
+        "median": 0.009999999999999787,
+        "max": 0.0900000000000003,
+        "p95": 0.012000000000000455
+      }
+    },
+    "workcell_final/obstacle": {
+      "status": "succeeded",
+      "elapsed_wall_s": 32.19724466599996,
+      "frames": 418,
+      "joint_messages": 2779,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.51,
+          -0.15,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.4689808818508091,
+          0.22560642055072563,
+          0.2949992767568436
+        ]
+      },
+      "detected": 139,
+      "camera_processing_ms": {
+        "n": 418,
+        "median": 0.6779919999644335,
+        "max": 6.619080000064059,
+        "p95": 1.792842649854265
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 3,
+      "planning_successes": 3,
+      "planning_wall_ms": {
+        "n": 3,
+        "median": 18.559817,
+        "max": 20.538349
+      },
+      "optimization_wall_ms": {
+        "n": 7,
+        "median": 0.422506,
+        "max": 2.85355
+      },
+      "command_sim_s": 20.57233,
+      "tracking_stages": 7,
+      "max_tracking_rmse_rad": 0.000537057,
+      "max_endpoint_joint_error_rad": 1.34921e-06,
+      "max_endpoint_tcp_error_m": 6.47454e-07,
+      "joint_feedback_period_sim_s": {
+        "n": 2778,
+        "median": 0.009999999999999787,
+        "max": 0.08199999999999985,
+        "p95": 0.012000000000000455
+      }
+    },
+    "workcell_final/offset": {
+      "status": "succeeded",
+      "elapsed_wall_s": 32.735306519999995,
+      "frames": 426,
+      "joint_messages": 2831,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.4,
+          -0.235,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46747081293831166,
+          0.22788534926162418,
+          0.2949995733937986
+        ]
+      },
+      "detected": 162,
+      "camera_processing_ms": {
+        "n": 426,
+        "median": 0.7201724999958969,
+        "max": 6.600893000040742,
+        "p95": 1.916566999909719
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 3,
+      "planning_successes": 3,
+      "planning_wall_ms": {
+        "n": 3,
+        "median": 16.616028,
+        "max": 20.354807
+      },
+      "optimization_wall_ms": {
+        "n": 7,
+        "median": 0.523892,
+        "max": 3.277
+      },
+      "command_sim_s": 21.05585,
+      "tracking_stages": 7,
+      "max_tracking_rmse_rad": 0.000512537,
+      "max_endpoint_joint_error_rad": 1.56947e-06,
+      "max_endpoint_tcp_error_m": 7.53505e-07,
+      "joint_feedback_period_sim_s": {
+        "n": 2830,
+        "median": 0.009999999999999787,
+        "max": 0.08800000000000008,
+        "p95": 0.012000000000000455
+      }
+    },
+    "workcell_final/out_of_region": {
+      "status": "failed: detect: Perceived cube is outside the configured pick region",
+      "elapsed_wall_s": 8.798739631999979,
+      "frames": 67,
+      "joint_messages": 438,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.69,
+          -0.23,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.69,
+          -0.23,
+          0.2949990841954761
+        ]
+      },
+      "detected": 66,
+      "camera_processing_ms": {
+        "n": 67,
+        "median": 1.627394999786702,
+        "max": 5.591785999968124,
+        "p95": 2.121800900067683
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      }
+    },
+    "workcell_nominal/nominal": {
+      "status": "failed: carry: Finger aperture is inconsistent with a centered grasp",
+      "elapsed_wall_s": 20.345409176999965,
+      "frames": 242,
+      "joint_messages": 1329,
+      "initial_ground_truth": {
+        "xyz_m": [
+          0.46,
+          -0.16,
+          0.2949990841954761
+        ]
+      },
+      "final_ground_truth": {
+        "xyz_m": [
+          0.46851210360439244,
+          0.22910680721480564,
+          0.451056621536716
+        ]
+      },
+      "detected": 99,
+      "camera_processing_ms": {
+        "n": 242,
+        "median": 0.7492479999768875,
+        "max": 9.801615000014863,
+        "p95": 1.8468609500587263
+      },
+      "camera_example": {
+        "width": 320,
+        "height": 240,
+        "rgb_encoding": "rgb8",
+        "depth_encoding": "32FC1",
+        "frame": "camera_optical_frame",
+        "intrinsics": [
+          260.96662780260226,
+          260.96662780260226,
+          160.0,
+          120.0
+        ]
+      },
+      "planning_attempts": 2,
+      "planning_successes": 2,
+      "planning_wall_ms": {
+        "n": 2,
+        "median": 24.250708500000002,
+        "max": 24.769721
+      },
+      "optimization_wall_ms": {
+        "n": 4,
+        "median": 0.994002,
+        "max": 2.56526
+      },
+      "command_sim_s": 9.62472,
+      "tracking_stages": 4,
+      "max_tracking_rmse_rad": 0.000399989,
+      "max_endpoint_joint_error_rad": 2.26996e-12,
+      "max_endpoint_tcp_error_m": 1.41948e-12,
+      "joint_feedback_period_sim_s": {
+        "n": 1328,
+        "median": 0.009999999999999787,
+        "max": 0.10199999999999987,
+        "p95": 0.012000000000000455
+      }
+    }
+  }
+}

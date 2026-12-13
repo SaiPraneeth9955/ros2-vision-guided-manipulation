@@ -1,0 +1,35 @@
+Panels:
+  - Class: rviz_common/Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.5
+      Cell Size: 0.1
+      Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Work surface scale
+      Plane Cell Count: 14
+    - Class: moveit_rviz_plugin/MotionPlanning
+      Enabled: true
+      Name: Motion planning
+      Robot Description: robot_description
+      Planning Group: arm
+      Planning Scene Topic: /monitored_planning_scene
+      Trajectory Topic: /display_planned_path
+    - Class: rviz_default_plugins/Pose
+      Enabled: true
+      Name: Camera-based object center
+      Topic:
+        Value: /object_pose
+  Enabled: true
+  Global Options:
+    Background Color: 33; 40; 52
+    Fixed Frame: world
+    Frame Rate: 30
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 1.35
+      Focal Point: {X: 0.39, Y: 0.0, Z: 0.35}
+      Pitch: 0.63
+      Yaw: 0.78

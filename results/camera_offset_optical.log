@@ -1,0 +1,5 @@
+[INFO] [1797192028.968068694] [static_transform_publisher_0zcaB3y7yk2XIFH8]: Spinning until stopped - publishing transform
+translation: ('0.000000', '0.000000', '0.000000')
+rotation: ('-0.500000', '0.500000', '-0.500000', '0.500000')
+from 'camera_link' to 'camera_optical_frame'
+[INFO] [1797192041.163096867] [rclcpp]: signal_handler(SIGINT/SIGTERM)

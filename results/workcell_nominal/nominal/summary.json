@@ -1,0 +1,20 @@
+{
+  "status": "failed: carry: Finger aperture is inconsistent with a centered grasp",
+  "elapsed_wall_s": 20.345409176999965,
+  "frames": 242,
+  "joint_messages": 1329,
+  "initial_ground_truth": {
+    "xyz_m": [
+      0.46,
+      -0.16,
+      0.2949990841954761
+    ]
+  },
+  "final_ground_truth": {
+    "xyz_m": [
+      0.46851210360439244,
+      0.22910680721480564,
+      0.451056621536716
+    ]
+  }
+}

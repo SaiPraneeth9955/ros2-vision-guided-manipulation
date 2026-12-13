@@ -1,0 +1,10 @@
+{"wall_s": 1033.467994459, "state": "idle"}
+{"wall_s": 1043.574243895, "state": "running"}
+{"wall_s": 1043.694199845, "state": "detect"}
+{"wall_s": 1043.770755257, "state": "open"}
+{"wall_s": 1044.621763836, "state": "approach"}
+{"wall_s": 1047.602395408, "state": "descend"}
+{"wall_s": 1050.156846093, "state": "grasp"}
+{"wall_s": 1051.056929874, "state": "lift"}
+{"wall_s": 1054.761474011, "state": "carry"}
+{"wall_s": 1057.262729654, "state": "failed: carry: Finger aperture is inconsistent with retaining the cube"}

@@ -1,0 +1,36 @@
+{
+  "home": {
+    "valid": true,
+    "contacts": []
+  },
+  "table_intersection": {
+    "valid": false,
+    "contacts": [
+      [
+        "base_link",
+        "upper_arm"
+      ],
+      [
+        "table",
+        "forearm"
+      ],
+      [
+        "table",
+        "upper_arm"
+      ],
+      [
+        "table",
+        "wrist_pitch"
+      ],
+      [
+        "table",
+        "wrist_roll"
+      ],
+      [
+        "table",
+        "wrist_tool"
+      ]
+    ]
+  },
+  "invalid_joint_accepted": false
+}

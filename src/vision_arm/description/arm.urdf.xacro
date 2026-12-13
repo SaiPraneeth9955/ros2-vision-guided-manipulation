@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="vision_arm">
+  <xacro:arg name="controllers" default="controllers.yaml"/>
+  <xacro:macro name="box" params="name m dx dy dz x y z color">
+    <link name="${name}">
+      <inertial>
+        <origin xyz="${x} ${y} ${z}"/>
+        <mass value="${m}"/>
+        <inertia ixx="${m*(dy*dy+dz*dz)/12}" ixy="0" ixz="0"
+                 iyy="${m*(dx*dx+dz*dz)/12}" iyz="0" izz="${m*(dx*dx+dy*dy)/12}"/>
+      </inertial>
+      <visual>
+        <origin xyz="${x} ${y} ${z}"/>
+        <geometry><box size="${dx} ${dy} ${dz}"/></geometry>
+        <material name="${name}_color"><color rgba="${color}"/></material>
+      </visual>
+      <collision>
+        <origin xyz="${x} ${y} ${z}"/>
+        <geometry><box size="${dx} ${dy} ${dz}"/></geometry>
+      </collision>
+    </link>
+  </xacro:macro>
+  <xacro:macro name="revolute" params="index parent child xyz axis lower upper effort velocity">
+    <joint name="joint_${index}" type="revolute">
+      <parent link="${parent}"/><child link="${child}"/>
+      <origin xyz="${xyz}"/><axis xyz="${axis}"/>
+      <limit lower="${lower}" upper="${upper}" effort="${effort}" velocity="${velocity}"/>
+      <dynamics damping="0.2" friction="0"/>
+    </joint>
+  </xacro:macro>
+
+  <link name="world"/>
+  <xacro:box name="base_link" m="6." dx=".15" dy=".15" dz=".40" x="0" y="0" z=".20" color=".2 .24 .32 1"/>
+  <joint name="world_mount" type="fixed">
+    <parent link="world"/><child link="base_link"/>
+  </joint>
+  <xacro:box name="shoulder" m="1.2" dx=".085" dy=".085" dz=".085" x="0" y="0" z="0" color=".95 .51 .14 1"/>
+  <xacro:box name="upper_arm" m="1.8" dx=".26" dy=".055" dz=".057" x=".155" y="0" z="0" color=".85 .88 .93 1"/>
+  <xacro:box name="forearm" m="1.05" dx=".23" dy=".045" dz=".05" x=".135" y="0" z="0" color=".95 .51 .14 1"/>
+  <xacro:box name="wrist_roll" m=".25" dx=".036" dy=".048" dz=".048" x=".016" y="0" z="0" color=".21 .26 .36 1"/>
+  <xacro:box name="wrist_pitch" m=".23" dx=".034" dy=".044" dz=".044" x=".015" y="0" z="0" color=".85 .88 .93 1"/>
+  <xacro:box name="wrist_tool" m=".39" dx=".034" dy=".103" dz=".041" x=".027" y="0" z="0" color=".21 .26 .36 1"/>
+  <xacro:revolute index="1" parent="base_link" child="shoulder" xyz="0 0 .46" axis="0 0 1" lower="-2.9" upper="2.9" effort="90" velocity="1.7"/>
+  <xacro:revolute index="2" parent="shoulder" child="upper_arm" xyz="0 0 0" axis="0 1 0" lower="-2.2" upper="1.6" effort="90" velocity="1.6"/>
+  <xacro:revolute index="3" parent="upper_arm" child="forearm" xyz=".31 0 0" axis="0 1 0" lower="-2.6" upper="2.6" effort="65" velocity="1.7"/>
+  <xacro:revolute index="4" parent="forearm" child="wrist_roll" xyz=".27 0 0" axis="1 0 0" lower="-3.0" upper="3.0" effort="30" velocity="2.3"/>
+  <xacro:revolute index="5" parent="wrist_roll" child="wrist_pitch" xyz=".034 0 0" axis="0 1 0" lower="-2.5" upper="2.5" effort="25" velocity="2.1"/>
+  <xacro:revolute index="6" parent="wrist_pitch" child="wrist_tool" xyz=".034 0 0" axis="1 0 0" lower="-3.0" upper="3.0" effort="20" velocity="2.3"/>
+  <link name="tool"/>
+  <joint name="tool_mount" type="fixed">
+    <parent link="wrist_tool"/><child link="tool"/><origin xyz=".086 0 0"/>
+  </joint>
+
+  <xacro:macro name="finger" params="side sign">
+    <xacro:box name="${side}_finger" m=".08" dx=".056" dy=".012" dz=".026" x=".020" y="0" z="0" color=".25 .28 .31 1"/>
+    <joint name="${side}_finger_joint" type="prismatic">
+      <parent link="wrist_tool"/><child link="${side}_finger"/>
+      <origin xyz=".056 ${sign*.019} 0"/><axis xyz="0 ${sign} 0"/>
+      <limit lower="0" upper=".025" effort="32" velocity=".09"/>
+      <dynamics damping="1.2" friction="0"/>
+    </joint>
+    <gazebo reference="${side}_finger"><mu1>1.8</mu1><mu2>1.8</mu2></gazebo>
+  </xacro:macro>
+  <xacro:finger side="left" sign="${1}"/>
+  <xacro:finger side="right" sign="${-1}"/>
+
+  <xacro:macro name="controlled" params="name initial">
+    <joint name="${name}">
+      <command_interface name="position"/>
+      <state_interface name="position"><param name="initial_value">${initial}</param></state_interface>
+      <state_interface name="velocity"/>
+    </joint>
+  </xacro:macro>
+  <ros2_control name="GazeboArm" type="system">
+    <hardware><plugin>gz_ros2_control/GazeboSimSystem</plugin></hardware>
+    <xacro:controlled name="joint_1" initial="0"/>
+    <xacro:controlled name="joint_2" initial="-.9"/>
+    <xacro:controlled name="joint_3" initial="1.7"/>
+    <xacro:controlled name="joint_4" initial="0"/>
+    <xacro:controlled name="joint_5" initial="-.8"/>
+    <xacro:controlled name="joint_6" initial="0"/>
+    <xacro:controlled name="left_finger_joint" initial=".024"/>
+    <xacro:controlled name="right_finger_joint" initial=".024"/>
+  </ros2_control>
+  <gazebo>
+    <plugin filename="libgz_ros2_control-system.so" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+      <parameters>$(arg controllers)</parameters>
+      <position_proportional_gain>1.0</position_proportional_gain>
+    </plugin>
+  </gazebo>
+</robot>

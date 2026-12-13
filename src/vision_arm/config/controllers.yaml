@@ -1,0 +1,36 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+    finger_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+arm_controller:
+  ros__parameters:
+    joints: [joint_1, joint_2, joint_3, joint_4, joint_5, joint_6]
+    command_interfaces: [position]
+    state_interfaces: [position, velocity]
+    allow_nonzero_velocity_at_trajectory_end: false
+    constraints:
+      stopped_velocity_tolerance: 0.06
+      goal_time: 1.5
+      joint_1: {trajectory: 0.12, goal: 0.025}
+      joint_2: {trajectory: 0.12, goal: 0.025}
+      joint_3: {trajectory: 0.12, goal: 0.025}
+      joint_4: {trajectory: 0.12, goal: 0.025}
+      joint_5: {trajectory: 0.12, goal: 0.025}
+      joint_6: {trajectory: 0.12, goal: 0.025}
+
+finger_controller:
+  ros__parameters:
+    joints: [left_finger_joint, right_finger_joint]
+    command_interfaces: [position]
+    state_interfaces: [position, velocity]
+    constraints:
+      goal_time: 1.5
+      stopped_velocity_tolerance: 0.03
+      left_finger_joint: {goal: 0.017}
+      right_finger_joint: {goal: 0.017}

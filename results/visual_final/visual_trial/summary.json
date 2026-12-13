@@ -1,0 +1,20 @@
+{
+  "status": "failed: carry: Finger aperture is inconsistent with retaining the cube",
+  "elapsed_wall_s": 24.473665564000157,
+  "frames": 266,
+  "joint_messages": 1931,
+  "initial_ground_truth": {
+    "xyz_m": [
+      0.46,
+      -0.16,
+      0.2949990841954761
+    ]
+  },
+  "final_ground_truth": {
+    "xyz_m": [
+      0.468409565982475,
+      0.22315236626580487,
+      0.4510065712485151
+    ]
+  }
+}

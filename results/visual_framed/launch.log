@@ -1,0 +1,536 @@
+[INFO] [launch]: All log files can be found below results/visual_framed/gui_ros_logs/2026-12-13-20-12-52-852407-ROG-406
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [434]
+[INFO] [robot_state_publisher-2]: process started with pid [435]
+[INFO] [parameter_bridge-3]: process started with pid [436]
+[INFO] [create-4]: process started with pid [437]
+[INFO] [static_transform_publisher-5]: process started with pid [438]
+[INFO] [static_transform_publisher-6]: process started with pid [439]
+[INFO] [move_group-7]: process started with pid [440]
+[INFO] [spawner-8]: process started with pid [441]
+[INFO] [spawner-9]: process started with pid [442]
+[INFO] [spawner-10]: process started with pid [443]
+[INFO] [localize-11]: process started with pid [444]
+[INFO] [manipulate-12]: process started with pid [445]
+[INFO] [rviz2-13]: process started with pid [446]
+[create-4] [INFO] [1797192773.158869954] [ros_gz_sim]: Waiting messages on topic [robot_description].
+[static_transform_publisher-5] [INFO] [1797192773.164956366] [static_transform_publisher_2bmYB05HO36jEI1S]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.480000', '0.000000', '1.180000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.707107', '0.000000', '0.707107')
+[static_transform_publisher-5] from 'base_link' to 'camera_link'
+[static_transform_publisher-6] [INFO] [1797192773.167764088] [static_transform_publisher_RVeGYsZZDgi59Tol]: Spinning until stopped - publishing transform
+[static_transform_publisher-6] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-6] rotation: ('-0.500000', '0.500000', '-0.500000', '0.500000')
+[static_transform_publisher-6] from 'camera_link' to 'camera_optical_frame'
+[robot_state_publisher-2] [INFO] [1797192773.183404777] [robot_state_publisher]: Robot initialized
+[move_group-7] [INFO] [1797192773.257680893] [move_group.moveit.moveit.ros.rdf_loader]: Loaded robot model in 0 seconds
+[move_group-7] [INFO] [1797192773.258057525] [move_group.moveit.moveit.core.robot_model]: Loading robot model 'vision_arm'...
+[move_group-7] [INFO] [1797192773.258096505] [move_group.moveit.moveit.core.robot_model]: No root/virtual joint specified in SRDF. Assuming fixed joint
+[move_group-7] [INFO] [1797192773.277546490] [move_group.moveit.moveit.kinematics.kdl_kinematics_plugin]: Joint weights for group 'arm': 1 1 1 1 1 1
+[manipulate-12] [INFO] [1797192773.279438877] [manipulate]: idle
+[move_group-7] [INFO] [1797192773.320966780] [move_group.moveit.moveit.ros.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[move_group-7] [INFO] [1797192773.321239816] [move_group.moveit.moveit.ros.moveit_cpp]: Listening to 'joint_states' for joint states
+[move_group-7] [INFO] [1797192773.322627434] [move_group.moveit.moveit.ros.current_state_monitor]: Listening to joint states on topic 'joint_states'
+[move_group-7] [INFO] [1797192773.324141669] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to '/attached_collision_object' for attached collision objects
+[move_group-7] [INFO] [1797192773.324182372] [move_group.moveit.moveit.ros.planning_scene_monitor]: Stopping existing planning scene publisher.
+[move_group-7] [INFO] [1797192773.324348507] [move_group.moveit.moveit.ros.planning_scene_monitor]: Stopped publishing maintained planning scene.
+[move_group-7] [INFO] [1797192773.325360507] [move_group.moveit.moveit.ros.planning_scene_monitor]: Publishing maintained planning scene on 'monitored_planning_scene'
+[move_group-7] [INFO] [1797192773.325654649] [move_group.moveit.moveit.ros.planning_scene_monitor]: Starting planning scene monitor
+[move_group-7] [INFO] [1797192773.327865131] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to '/planning_scene'
+[move_group-7] [INFO] [1797192773.327946038] [move_group.moveit.moveit.ros.planning_scene_monitor]: Starting world geometry update monitor for collision objects, attached objects, octomap updates.
+[move_group-7] [INFO] [1797192773.329551392] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to 'collision_object'
+[move_group-7] [INFO] [1797192773.331271567] [move_group.moveit.moveit.ros.planning_scene_monitor]: Listening to 'planning_scene_world' for planning scene world geometry
+[move_group-7] [WARN] [1797192773.331605110] [move_group.moveit.moveit.ros.occupancy_map_monitor]: Resolution not specified for Octomap. Assuming resolution = 0.1 instead
+[move_group-7] [ERROR] [1797192773.331637577] [move_group.moveit.moveit.ros.occupancy_map_monitor]: No 3D sensor plugin(s) defined for octomap updates
+[move_group-7] [INFO] [1797192773.365084382] [move_group.moveit.moveit.ros.planning_pipeline]: Successfully loaded planner 'OMPL'
+[move_group-7] [WARN] [1797192773.365149757] [move_group.moveit.moveit.ros.planning_pipeline]: No planning request adapter names specified.
+[move_group-7] [WARN] [1797192773.365155173] [move_group.moveit.moveit.ros.planning_pipeline]: No planning response adapter names specified.
+[move_group-7] [INFO] [1797192773.407367300] [move_group.moveit.moveit.plugins.simple_controller_manager]: Added FollowJointTrajectory controller for arm_controller
+[move_group-7] [INFO] [1797192773.407617212] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-7] [INFO] [1797192773.407645576] [move_group.moveit.moveit.plugins.simple_controller_manager]: Returned 1 controllers in list
+[move_group-7] [INFO] [1797192773.408380377] [move_group.moveit.moveit.ros.trajectory_execution_manager]: Trajectory execution is not managing controllers
+[move_group-7] [INFO] [1797192773.408411091] [move_group]: MoveGroup debug mode is ON
+[move_group-7] [INFO] [1797192773.450739617] [move_group.moveit.moveit.ros.move_group.executable]:
+[move_group-7]
+[move_group-7] ********************************************************
+[move_group-7] * MoveGroup using:
+[move_group-7] *     - apply_planning_scene_service
+[move_group-7] *     - clear_octomap_service
+[move_group-7] *     - get_group_urdf
+[move_group-7] *     - load_geometry_from_file
+[move_group-7] *     - CartesianPathService
+[move_group-7] *     - execute_trajectory_action
+[move_group-7] *     - get_planning_scene_service
+[move_group-7] *     - kinematics_service
+[move_group-7] *     - move_action
+[move_group-7] *     - motion_plan_service
+[move_group-7] *     - query_planners_service
+[move_group-7] *     - state_validation_service
+[move_group-7] *     - save_geometry_to_file
+[move_group-7] ********************************************************
+[move_group-7]
+[move_group-7] [INFO] [1797192773.450837802] [move_group.moveit.moveit.ros.move_group.context]: MoveGroup context using pipeline ompl
+[move_group-7] [INFO] [1797192773.450855303] [move_group.moveit.moveit.ros.move_group.context]: MoveGroup context initialization complete
+[move_group-7] [96mLoading 'move_group/ApplyPlanningSceneService'...[0m
+[move_group-7] [96mLoading 'move_group/ClearOctomapService'...[0m
+[move_group-7] [96mLoading 'move_group/GetUrdfService'...[0m
+[move_group-7] [96mLoading 'move_group/LoadGeometryFromFileService'...[0m
+[move_group-7] [96mLoading 'move_group/MoveGroupCartesianPathService'...[0m
+[move_group-7] [96mLoading 'move_group/MoveGroupExecuteTrajectoryAction'...[0m
+[move_group-7] [96mLoading 'move_group/MoveGroupGetPlanningSceneService'...[0m
+[move_group-7] [96mLoading 'move_group/MoveGroupKinematicsService'...[0m
+[move_group-7] [96mLoading 'move_group/MoveGroupMoveAction'...[0m
+[move_group-7] [96mLoading 'move_group/MoveGroupPlanService'...[0m
+[move_group-7] [96mLoading 'move_group/MoveGroupQueryPlannersService'...[0m
+[move_group-7] [96mLoading 'move_group/MoveGroupStateValidationService'...[0m
+[move_group-7] [96mLoading 'move_group/SaveGeometryToFileService'...[0m
+[move_group-7]
+[move_group-7] [92mYou can start planning now![0m
+[move_group-7]
+[gz-1] [1;32m[Msg] [0m[1;32mReceived world [[0m[1;32m/tmp/vision-workcell-3z64qipz/workcell.sdf[0m[1;32m] from the GUI.[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mGazebo Sim Server v[0m[1;32m8.15.0[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLoading SDF world file[[0m[1;32m/tmp/vision-workcell-3z64qipz/workcell.sdf[0m[1;32m].[0m
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/world[@name="workcell"]/model[@name="overhead"]/link[@name="camera_link"]/sensor[@name="rgbd"]/gz_frame_id:/tmp/vision-workcell-3z64qipz/workcell.sdf:L57]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[spawner-8] [INFO] [1797192773.679764594] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[rviz2-13] [INFO] [1797192773.720026417] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-13] [INFO] [1797192773.720477145] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[rviz2-13] [INFO] [1797192773.777419041] [rviz2]: Stereo is NOT SUPPORTED
+[create-4] [INFO] [1797192773.844948949] [ros_gz_sim]: Entity creation successful.
+[gz-1] [1;32m[Msg] [0m[1;32mServing entity system service on [[0m[1;32m/[0m[1;32mentity/system/add[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/workcell/create_multiple[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mCreate[0m[1;32m service on [[0m[1;32m/world/workcell/create_multiple/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/workcell/remove[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mRemove[0m[1;32m service on [[0m[1;32m/world/workcell/remove/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/workcell/set_pose[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/workcell/set_pose/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/workcell/set_pose_vector[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPose[0m[1;32m service on [[0m[1;32m/world/workcell/set_pose_vector/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/workcell/light_config[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLight configuration[0m[1;32m service on [[0m[1;32m/world/workcell/light_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/workcell/set_physics[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPhysics[0m[1;32m service on [[0m[1;32m/world/workcell/set_physics/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/workcell/set_spherical_coordinates[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mSphericalCoordinates[0m[1;32m service on [[0m[1;32m/world/workcell/set_spherical_coordinates/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/workcell/enable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mEnable collision[0m[1;32m service on [[0m[1;32m/world/workcell/enable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/workcell/disable_collision[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mDisable collision[0m[1;32m service on [[0m[1;32m/world/workcell/disable_collision/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/workcell/visual_config[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/workcell/visual_config/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/workcell/wheel_slip[0m[1;32m] (async)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mMaterial[0m[1;32m service on [[0m[1;32m/world/workcell/wheel_slip/blocking[0m[1;32m] (blocking)[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLoaded level [[0m[1;32mdefault[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing world controls on [[0m[1;32m/world/workcell[0m[1;32m/control], [[0m[1;32m/world/workcell[0m[1;32m/control/state] and [[0m[1;32m/world/workcell[0m[1;32m/playback/control][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing GUI information on [[0m[1;32m/world/workcell[0m[1;32m/[0m[1;32mgui/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mWorld [[0m[1;32mworkcell[0m[1;32m] initialized with [[0m[1;32mfast[0m[1;32m] physics profile.[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing world SDF generation service on [[0m[1;32m/world/workcell[0m[1;32m/[0m[1;32mgenerate_world_sdf[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing world names on [[0m[1;32m/gazebo/worlds[0m[1;32m][0m[1;32m[0m
+[rviz2-13] Warning: class_loader.impl: SEVERE WARNING!!! A namespace collision has occurred with plugin factory for class rviz_default_plugins::displays::InteractiveMarkerDisplay. New factory will OVERWRITE existing one. This situation occurs when libraries containing plugins are directly linked against an executable (the one running right now generating this message). Please separate plugins out into their own library or just don't link against the library and use either class_loader::ClassLoader/MultiLibraryClassLoader to open.
+[rviz2-13]          at line 321 in /opt/ros/jazzy/include/class_loader/class_loader/class_loader_core.hpp
+[INFO] [create-4]: process has finished cleanly [pid 437]
+[parameter_bridge-3] [INFO] [1797192774.172702792] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797192774.177356450] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/rgb (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797192774.181349682] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797192774.183150811] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[gz-1] [1;32m[Msg] [0m[1;32m[Msg] [0m[1;32mGazebo Sim GUI    v[0m[1;32m8.15.0[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mDetected Wayland. Setting Qt to use the xcb plugin: [0m[1;32m'QT_QPA_PLATFORM=xcb'.[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading config [[0m[1;32m[wsl-user-home]/.gz/sim/8/gui.config[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32m3D View[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mMinimalScene[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libMinimalScene.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCurrently tracking topic on [[0m[1;32m/gui/currently_tracked[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mEntity Context Menu[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mEntityContextMenuPlugin[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libEntityContextMenuPlugin.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mScene Manager[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mGzSceneManager[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libGzSceneManager.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera view controller topic advertised on [[0m[1;32m/gui/camera/view_control[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera reference visual topic advertised on [[0m[1;32m/gui/camera/view_control/reference_visual[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera view control sensitivity advertised on [[0m[1;32m/gui/camera/view_control/sensitivity[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mInteractive view control[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mInteractiveViewControl[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libInteractiveViewControl.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mCamera tracking[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mCameraTracking[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libCameraTracking.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/workcell/stats[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mMarker Manager[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mMarkerManager[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libMarkerManager.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mSelect entities[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mSelectEntities[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libSelectEntities.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mSpawn[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mSpawn[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libSpawn.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView as transparent service on [[0m[1;32m/gui/view/transparent[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView as wireframes service on [[0m[1;32m/gui/view/wireframes[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView center of mass service on [[0m[1;32m/gui/view/com[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView inertia service on [[0m[1;32m/gui/view/inertia[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView collisions service on [[0m[1;32m/gui/view/collisions[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView joints service on [[0m[1;32m/gui/view/joints[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mView frames service on [[0m[1;32m/gui/view/frames[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mVisualization capabilities[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mVisualizationCapabilities[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libVisualizationCapabilities.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mUsing world control service [[0m[1;32m/world/workcell/control[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/workcell/stats[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mWorld control[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mWorldControl[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libWorldControl.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mListening to stats on [[0m[1;32m/world/workcell/stats[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mWorld stats[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mWorldStats[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libWorldStats.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mShapes[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mShapes[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libShapes.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mLights[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mLights[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libLights.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mTransform control[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mTransformControl[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libTransformControl.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mScreenshot service on [[0m[1;32m/gui/screenshot[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mScreenshot[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mScreenshot[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_gui_vendor/lib/gz-gui-8/plugins/libScreenshot.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mCopy/Paste[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mCopyPaste[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libCopyPaste.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mComponent inspector[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;33m[GUI] [Wrn] [Application.cc:908] [0m[1;33m[QT] file::/WorldStats/WorldStats.qml:53:3: QML RowLayout: Binding loop detected for property "x"[0m[1;33m[0m
+[gz-1] [1;33m[GUI] [Wrn] [Ogre2RenderTarget.cc:696] [0m[1;33mAnti-aliasing level of '[0m[1;33m8[0m[1;33m' [0m[1;33mis not supported; valid FSAA levels are: [0m[1;33m[ 0 4 ][0m[1;33m. Setting to 1[0m[1;33m[0m
+[gz-1] [INFO] [1797192775.611865277] [gz_ros_control]: [gz_ros2_control] Fixed joint ['world_mount'] (Entity='52') is skipped.
+[gz-1] [INFO] [1797192775.616504783] [gz_ros_control]: Loading controller_manager
+[gz-1] [INFO] [1797192775.642291728] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gz-1] [WARN] [1797192775.642354468] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gz-1] [INFO] [1797192775.661375335] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[gz-1] [WARN] [1797192775.661498220] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[gz-1] [INFO] [1797192776.295273880] [controller_manager]: Received robot description from topic.
+[gz-1] [INFO] [1797192776.295381310] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gz-1] [INFO] [1797192776.302014827] [gz_ros_control]: The position_proportional_gain has been set to: 1
+[gz-1] [INFO] [1797192776.302143301] [gz_ros_control]: Loading joint: joint_1
+[gz-1] [INFO] [1797192776.302154668] [gz_ros_control]: 	State:
+[gz-1] [INFO] [1797192776.302161602] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302188994] [gz_ros_control]: 			 found initial value: 0.000000
+[gz-1] [INFO] [1797192776.302196982] [gz_ros_control]: 		 velocity
+[gz-1] [INFO] [1797192776.302207040] [gz_ros_control]: 	Command:
+[gz-1] [INFO] [1797192776.302210732] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302225399] [gz_ros_control]: Loading joint: joint_2
+[gz-1] [INFO] [1797192776.302232557] [gz_ros_control]: 	State:
+[gz-1] [INFO] [1797192776.302238036] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302243817] [gz_ros_control]: 			 found initial value: -0.900000
+[gz-1] [INFO] [1797192776.302248612] [gz_ros_control]: 		 velocity
+[gz-1] [INFO] [1797192776.302251912] [gz_ros_control]: 	Command:
+[gz-1] [INFO] [1797192776.302255340] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302265291] [gz_ros_control]: Loading joint: joint_3
+[gz-1] [INFO] [1797192776.302268797] [gz_ros_control]: 	State:
+[gz-1] [INFO] [1797192776.302271795] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302275486] [gz_ros_control]: 			 found initial value: 1.700000
+[gz-1] [INFO] [1797192776.302279041] [gz_ros_control]: 		 velocity
+[gz-1] [INFO] [1797192776.302282078] [gz_ros_control]: 	Command:
+[gz-1] [INFO] [1797192776.302284978] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302292830] [gz_ros_control]: Loading joint: joint_4
+[gz-1] [INFO] [1797192776.302296531] [gz_ros_control]: 	State:
+[gz-1] [INFO] [1797192776.302299460] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302302214] [gz_ros_control]: 			 found initial value: 0.000000
+[gz-1] [INFO] [1797192776.302305398] [gz_ros_control]: 		 velocity
+[gz-1] [INFO] [1797192776.302308396] [gz_ros_control]: 	Command:
+[gz-1] [INFO] [1797192776.302311306] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302318493] [gz_ros_control]: Loading joint: joint_5
+[gz-1] [INFO] [1797192776.302321598] [gz_ros_control]: 	State:
+[gz-1] [INFO] [1797192776.302324616] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302328669] [gz_ros_control]: 			 found initial value: -0.800000
+[gz-1] [INFO] [1797192776.302332087] [gz_ros_control]: 		 velocity
+[gz-1] [INFO] [1797192776.302335280] [gz_ros_control]: 	Command:
+[gz-1] [INFO] [1797192776.302338415] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302346393] [gz_ros_control]: Loading joint: joint_6
+[gz-1] [INFO] [1797192776.302349528] [gz_ros_control]: 	State:
+[gz-1] [INFO] [1797192776.302352350] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302358277] [gz_ros_control]: 			 found initial value: 0.000000
+[gz-1] [INFO] [1797192776.302361881] [gz_ros_control]: 		 velocity
+[gz-1] [INFO] [1797192776.302365113] [gz_ros_control]: 	Command:
+[gz-1] [INFO] [1797192776.302367867] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302376392] [gz_ros_control]: Loading joint: left_finger_joint
+[gz-1] [INFO] [1797192776.302379869] [gz_ros_control]: 	State:
+[gz-1] [INFO] [1797192776.302382877] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.302385728] [gz_ros_control]: 			 found initial value: 0.024000
+[gz-1] [INFO] [1797192776.302389283] [gz_ros_control]: 		 velocity
+[gz-1] [INFO] [1797192776.302392476] [gz_ros_control]: 	Command:
+[gz-1] [INFO] [1797192776.302395591] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.303130088] [gz_ros_control]: Loading joint: right_finger_joint
+[gz-1] [INFO] [1797192776.303152168] [gz_ros_control]: 	State:
+[gz-1] [INFO] [1797192776.303156054] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.303160087] [gz_ros_control]: 			 found initial value: 0.024000
+[gz-1] [INFO] [1797192776.303165575] [gz_ros_control]: 		 velocity
+[gz-1] [INFO] [1797192776.303169316] [gz_ros_control]: 	Command:
+[gz-1] [INFO] [1797192776.303172216] [gz_ros_control]: 		 position
+[gz-1] [INFO] [1797192776.303337359] [controller_manager]: Initialize hardware 'GazeboArm'
+[gz-1] [WARN] [1797192776.303362085] [controller_manager.hardware_component.system.GazeboArm]: Executor is not available during hardware component initialization for 'GazeboArm'. Skipping node creation!
+[gz-1] [INFO] [1797192776.303442367] [controller_manager]: Successful initialization of hardware 'GazeboArm'
+[gz-1] [INFO] [1797192776.303698133] [controller_manager]: Activating component 'GazeboArm'.
+[gz-1] [INFO] [1797192776.303715271] [resource_manager]: 'configure' hardware 'GazeboArm'
+[gz-1] [INFO] [1797192776.303721062] [gz_ros_control]: System Successfully configured!
+[gz-1] [INFO] [1797192776.303725994] [resource_manager]: Successful 'configure' of hardware 'GazeboArm'
+[gz-1] [INFO] [1797192776.303734402] [resource_manager]: 'activate' hardware 'GazeboArm'
+[gz-1] [INFO] [1797192776.303751853] [resource_manager]: Successful 'activate' of hardware 'GazeboArm'
+[gz-1] [WARN] [1797192776.303896166] [controller_manager]: Component 'GazeboArm' does not have read or write statistics initialized, skipping registration.
+[gz-1] [INFO] [1797192776.303906517] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[gz-1] [INFO] [1797192776.437084828] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gz-1] [INFO] [1797192776.437162873] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[gz-1] [INFO] [1797192776.444614030] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file [wsl-user-home]/.cache/vision-arm/install/vision_arm/share/vision_arm/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true
+[spawner-8] [INFO] [1797192776.473493121] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[gz-1] [INFO] [1797192776.476066925] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gz-1] [INFO] [1797192776.476338531] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gz-1] [INFO] [1797192776.573172580] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[rviz2-13] [ERROR] [1797192776.972125824] [moveit_3967141196.moveit.ros.motion_planning_frame]: Action server: /recognize_objects not available
+[rviz2-13] [INFO] [1797192777.003155542] [moveit_3967141196.moveit.ros.motion_planning_frame]: MoveGroup namespace changed: / -> . Reloading params.
+[rviz2-13] [INFO] [1797192777.079675622] [moveit_3967141196.moveit.ros.rdf_loader]: Loaded robot model in 0 seconds
+[rviz2-13] [INFO] [1797192777.080081024] [moveit_3967141196.moveit.core.robot_model]: Loading robot model 'vision_arm'...
+[rviz2-13] [INFO] [1797192777.080139968] [moveit_3967141196.moveit.core.robot_model]: No root/virtual joint specified in SRDF. Assuming fixed joint
+[rviz2-13] [INFO] [1797192777.092792085] [moveit_3967141196.moveit.kinematics.kdl_kinematics_plugin]: Joint weights for group 'arm': 1 1 1 1 1 1
+[rviz2-13] [INFO] [1797192777.149031299] [moveit_3967141196.moveit.ros.planning_scene_monitor]: Starting planning scene monitor
+[rviz2-13] [INFO] [1797192777.150450382] [moveit_3967141196.moveit.ros.planning_scene_monitor]: Listening to '/monitored_planning_scene'
+[rviz2-13] [INFO] [1797192777.176139586] [interactive_marker_display_96866126060848]: Connected on namespace: /rviz_moveit_motion_planning_display/robot_interaction_interactive_marker_topic
+[rviz2-13] [INFO] [1797192777.189039183] [moveit_3967141196.moveit.ros.motion_planning_frame]: group arm
+[rviz2-13] [INFO] [1797192777.189126398] [moveit_3967141196.moveit.ros.motion_planning_frame]: Constructing new MoveGroup connection for group 'arm' in namespace ''
+[rviz2-13] [INFO] [1797192777.202131708] [interactive_marker_display_96866126060848]: Sending request for interactive markers
+[rviz2-13] [INFO] [1797192777.213537608] [interactive_marker_display_96866126060848]: Service response received for initialization
+[rviz2-13] [INFO] [1797192777.222215089] [moveit_3967141196.moveit.ros.move_group_interface]: Ready to take commands for planning group arm.
+[rviz2-13] [INFO] [1797192777.224552533] [moveit_3967141196.moveit.ros.motion_planning_frame]: group arm
+[gz-1] [WARN] [1797192777.725525051] [gz_ros_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.002 s).
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mComponentInspector[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libComponentInspector.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCurrently tracking topic on [[0m[1;32m/gui/currently_tracked[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mAdded plugin [[0m[1;32mEntity tree[0m[1;32m] to main window[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoaded plugin [[0m[1;32mEntityTree[0m[1;32m] from path [[0m[1;32m/opt/ros/jazzy/opt/gz_sim_vendor/lib/gz-sim-8/plugins/gui/libEntityTree.so[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mUsing server control service [[0m[1;32m/server_control[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mgz-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mMove to service on [[0m[1;32m/gui/move_to[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mFollow service on [[0m[1;32m/gui/follow[0m[1;32m] (deprecated)[0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mTracking topic on [[0m[1;32m/gui/track[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mTracking status topic on [[0m[1;32m/gui/currently_tracked[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mMove to pose service on [[0m[1;32m/gui/move_to/pose[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mCamera pose topic advertised on [[0m[1;32m/gui/camera/pose[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[GUI] [0m[1;32m[Msg] [0m[1;32mFollow offset service on [[0m[1;32m/gui/follow/offset[0m[1;32m] (deprecated)[0m[1;32m[0m
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="overhead"]/link[@name="camera_link"]/sensor[@name="rgbd"]/gz_frame_id:<data-string>:L21]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [INFO] [1797192778.175974482] [controller_manager]: Successfully switched controllers!
+[spawner-8] [INFO] [1797192778.187263425] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[spawner-9] [INFO] [1797192778.375960532] [spawner_arm_controller]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [spawner-8]: process has finished cleanly [pid 441]
+[gz-1] [INFO] [1797192779.631682405] [controller_manager]: Loading controller : 'arm_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gz-1] [INFO] [1797192779.631750216] [controller_manager]: Loading controller 'arm_controller'
+[gz-1] [INFO] [1797192779.643627798] [controller_manager]: Controller 'arm_controller' node arguments: --ros-args --params-file [wsl-user-home]/.cache/vision-arm/install/vision_arm/share/vision_arm/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true
+[spawner-9] [INFO] [1797192779.697570872] [spawner_arm_controller]: Loaded arm_controller
+[gz-1] [INFO] [1797192779.700516526] [controller_manager]: Configuring controller: 'arm_controller'
+[gz-1] [INFO] [1797192779.701026828] [arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gz-1] [INFO] [1797192779.701112715] [arm_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gz-1] [INFO] [1797192779.701166943] [arm_controller]: Using 'splines' interpolation method.
+[gz-1] [INFO] [1797192779.708093363] [arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[gz-1] [INFO] [1797192779.726663601] [arm_controller]: Setting initial scaling factor to 1.000000
+[gz-1] [INFO] [1797192779.726743228] [arm_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gz-1] [INFO] [1797192779.738003205] [controller_manager]: Activating controllers: [ arm_controller ]
+[gz-1] [INFO] [1797192779.745400770] [arm_controller]: action_execution_timeout is disabled (set to 0.0)
+[gz-1] [INFO] [1797192779.745562398] [controller_manager]: Successfully switched controllers!
+[spawner-9] [INFO] [1797192779.756445702] [spawner_arm_controller]: Configured and activated arm_controller
+[spawner-10] [INFO] [1797192779.909079328] [spawner_finger_controller]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [spawner-9]: process has finished cleanly [pid 442]
+[gz-1] [1;32mResource path add service on [[0m[1;32m/gazebo/resource_paths/add[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource path get service on [[0m[1;32m/gazebo/resource_paths/get[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource path resolve service on [[0m[1;32m/gazebo/resource_paths/resolve[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mResource paths published on [[0m[1;32m/gazebo/resource_paths[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServer control service on [[0m[1;32m/server_control[0m[1;32m].[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mFound no publishers on /stats, adding root stats topic[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mFound no publishers on /clock, adding root clock topic[0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mLoading plugin [[0m[1;32mgz-rendering-ogre2[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing scene information on [[0m[1;32m/world/workcell[0m[1;32m/[0m[1;32mscene/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing graph information on [[0m[1;32m/world/workcell[0m[1;32m/[0m[1;32mscene/graph[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing full state on [[0m[1;32m/world/workcell[0m[1;32m/[0m[1;32mstate[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mServing full state (async) on [[0m[1;32m/world/workcell[0m[1;32m/[0m[1;32mstate_async[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing scene information on [[0m[1;32m/world/workcell/scene/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing entity deletions on [[0m[1;32m/world/workcell/scene/deletion[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing state changes on [[0m[1;32m/world/workcell/state[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing pose messages on [[0m[1;32m/world/workcell[0m[1;32m/[0m[1;32mpose/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [1;32m[Msg] [0m[1;32mPublishing dynamic pose messages on [[0m[1;32m/world/workcell[0m[1;32m/[0m[1;32mdynamic_pose/info[0m[1;32m][0m[1;32m[0m
+[gz-1] [INFO] [1797192782.665178996] [controller_manager]: Loading controller : 'finger_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gz-1] [INFO] [1797192782.665255908] [controller_manager]: Loading controller 'finger_controller'
+[gz-1] [INFO] [1797192782.665662131] [controller_manager]: Controller 'finger_controller' node arguments: --ros-args --params-file [wsl-user-home]/.cache/vision-arm/install/vision_arm/share/vision_arm/config/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true
+[spawner-10] [INFO] [1797192782.706767746] [spawner_finger_controller]: Loaded finger_controller
+[gz-1] [INFO] [1797192782.709375592] [controller_manager]: Configuring controller: 'finger_controller'
+[gz-1] [INFO] [1797192782.709743182] [finger_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gz-1] [INFO] [1797192782.709790310] [finger_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gz-1] [INFO] [1797192782.709805290] [finger_controller]: Using 'splines' interpolation method.
+[gz-1] [INFO] [1797192782.714620495] [finger_controller]: Action status changes will be monitored at 20.00 Hz.
+[gz-1] [INFO] [1797192782.727584197] [finger_controller]: Setting initial scaling factor to 1.000000
+[gz-1] [INFO] [1797192782.727630348] [finger_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gz-1] [INFO] [1797192782.739213931] [controller_manager]: Activating controllers: [ finger_controller ]
+[gz-1] [INFO] [1797192782.745574378] [controller_manager]: Successfully switched controllers!
+[spawner-10] [INFO] [1797192782.756514556] [spawner_finger_controller]: Configured and activated finger_controller
+[INFO] [spawner-10]: process has finished cleanly [pid 443]
+[manipulate-12] [INFO] [1797192792.931949305] [manipulate]: running
+[manipulate-12] [INFO] [1797192792.972970260] [moveit_4043168087.moveit.ros.rdf_loader]: Loaded robot model in 0.004 seconds
+[manipulate-12] [INFO] [1797192792.973211469] [moveit_4043168087.moveit.core.robot_model]: Loading robot model 'vision_arm'...
+[manipulate-12] [INFO] [1797192792.973233540] [moveit_4043168087.moveit.core.robot_model]: No root/virtual joint specified in SRDF. Assuming fixed joint
+[manipulate-12] [INFO] [1797192792.981868016] [moveit_4043168087.moveit.kinematics.kdl_kinematics_plugin]: Joint weights for group 'arm': 1 1 1 1 1 1
+[manipulate-12] [INFO] [1797192793.007277742] [moveit_4043168087.moveit.ros.move_group_interface]: Ready to take commands for planning group arm.
+[manipulate-12] [INFO] [1797192793.054844446] [manipulate]: detect
+[manipulate-12] [INFO] [1797192793.130672011] [manipulate]: pick_xyz,0.461783,-0.155168,0.294999
+[manipulate-12] [INFO] [1797192793.130752106] [manipulate]: open
+[gz-1] [INFO] [1797192793.131379596] [finger_controller]: Received new action goal
+[gz-1] [INFO] [1797192793.131478660] [finger_controller]: Accepted new action goal
+[gz-1] [INFO] [1797192793.975134483] [finger_controller]: Goal reached, success!
+[manipulate-12] [INFO] [1797192793.982616895] [manipulate]: approach
+[manipulate-12] [INFO] [1797192793.986266040] [manipulate]: ik,approach,0.547591,4,7.45991e-07,6.8451e-08
+[manipulate-12] [INFO] [1797192793.986695366] [moveit_4043168087.moveit.ros.move_group_interface]: MoveGroup action client/server ready
+[manipulate-12] [INFO] [1797192793.987865887] [moveit_4043168087.moveit.ros.move_group_interface]: Planning request accepted
+[move_group-7] [INFO] [1797192793.987434762] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-7] [INFO] [1797192793.988230783] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-7] [INFO] [1797192793.995343251] [move_group.moveit.moveit.ros.move_group.move_action]: Planning request received for MoveGroup action. Forwarding to planning pipeline.
+[move_group-7] [WARN] [1797192793.996161019] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: It looks like the planning volume was not specified.
+[move_group-7] [INFO] [1797192793.996641793] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'arm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-7] [INFO] [1797192793.996908400] [move_group]: Calling Planner 'OMPL'
+[move_group-7] [INFO] [1797192794.010315379] [move_group.moveit.moveit.ros.move_group.move_action]: Motion plan was computed successfully.
+[manipulate-12] [INFO] [1797192794.010790237] [moveit_4043168087.moveit.ros.move_group_interface]: Planning request complete!
+[manipulate-12] [INFO] [1797192794.011504594] [moveit_4043168087.moveit.ros.move_group_interface]: time taken to generate plan: 0.0127627 seconds
+[manipulate-12] [INFO] [1797192794.011630933] [manipulate]: planning,approach,25.184752,1
+[manipulate-12] [INFO] [1797192794.017651993] [manipulate]: trajectory,approach,4.50585,21,2.07011,11.9084,1.14482e-30,2061.42,0.30939,1.6,2,2.07011,2.92409,0,14.4333,1.26,1.32684,0
+[gz-1] [INFO] [1797192794.018183155] [arm_controller]: Received new action goal
+[gz-1] [INFO] [1797192794.018261100] [arm_controller]: Accepted new action goal
+[gz-1] [INFO] [1797192796.944983876] [arm_controller]: Goal reached, success!
+[manipulate-12] [INFO] [1797192796.969407214] [manipulate]: tracking,approach,2951.34,58,0.000406373,1.7677e-12,1.09952e-12
+[manipulate-12] [INFO] [1797192796.969654424] [manipulate]: descend
+[manipulate-12] [INFO] [1797192796.970998904] [manipulate]: ik,descend,0.057537,2,2.21289e-06,8.69826e-09
+[manipulate-12] [INFO] [1797192796.971092500] [manipulate]: ik,descend,0.032217,2,1.95768e-06,7.39328e-09
+[manipulate-12] [INFO] [1797192796.971147372] [manipulate]: ik,descend,0.025573,2,1.79545e-06,7.47561e-09
+[manipulate-12] [INFO] [1797192796.971195348] [manipulate]: ik,descend,0.027159,2,1.73184e-06,7.68026e-09
+[manipulate-12] [INFO] [1797192796.971232788] [manipulate]: ik,descend,0.022081,2,1.77253e-06,7.98406e-09
+[manipulate-12] [INFO] [1797192796.972851369] [manipulate]: trajectory,descend,0.399376,6,0.459464,2.52101,0.000690943,942.788,0.275609,1.6,6,0.459464,2.52101,0.000690943,942.788,0.275609,1.6,0
+[gz-1] [INFO] [1797192796.973444591] [arm_controller]: Received new action goal
+[gz-1] [INFO] [1797192796.973519735] [arm_controller]: Accepted new action goal
+[gz-1] [INFO] [1797192799.495377732] [arm_controller]: Goal reached, success!
+[manipulate-12] [INFO] [1797192799.524392730] [manipulate]: tracking,descend,2551.29,50,0.000136136,1.50147e-12,1.08427e-12
+[manipulate-12] [INFO] [1797192799.524576976] [manipulate]: grasp
+[gz-1] [INFO] [1797192799.524816192] [finger_controller]: Received new action goal
+[gz-1] [INFO] [1797192799.524877980] [finger_controller]: Accepted new action goal
+[gz-1] [INFO] [1797192800.364916194] [finger_controller]: Goal reached, success!
+[manipulate-12] [INFO] [1797192800.376259101] [manipulate]: grasp_aperture,grasp,0.012087,0.011887
+[manipulate-12] [INFO] [1797192800.376339662] [manipulate]: lift
+[manipulate-12] [INFO] [1797192800.377191704] [manipulate]: ik,lift,0.045854,2,1.79906e-06,8.07211e-09
+[manipulate-12] [INFO] [1797192800.377564228] [manipulate]: ik,lift,0.130899,2,1.73386e-06,7.76876e-09
+[manipulate-12] [INFO] [1797192800.377766167] [manipulate]: ik,lift,0.036208,2,1.77305e-06,7.56104e-09
+[manipulate-12] [INFO] [1797192800.377840434] [manipulate]: ik,lift,0.032934,2,1.91284e-06,7.46828e-09
+[manipulate-12] [INFO] [1797192800.377923918] [manipulate]: ik,lift,0.029338,2,2.14446e-06,7.52842e-09
+[manipulate-12] [INFO] [1797192800.379476766] [manipulate]: trajectory,lift,0.443106,6,0.459471,3.68219,0.000689164,141.82,0.188604,0.75,6,0.459471,3.68219,0.000689164,141.82,0.188604,0.75,0
+[gz-1] [INFO] [1797192800.380252476] [arm_controller]: Received new action goal
+[gz-1] [INFO] [1797192800.380300542] [arm_controller]: Accepted new action goal
+[gz-1] [INFO] [1797192804.906490983] [arm_controller]: Goal reached, success!
+[manipulate-12] [INFO] [1797192804.921989545] [manipulate]: tracking,lift,3701.46,73,0.000101123,1.83431e-12,1.13502e-12
+[manipulate-12] [INFO] [1797192804.922160996] [manipulate]: grasp_aperture,lift,0.011556,0.012440
+[manipulate-12] [INFO] [1797192804.922233207] [manipulate]: carry
+[manipulate-12] [INFO] [1797192804.923882500] [manipulate]: ik,carry,0.08935,7,4.25034e-07,3.92713e-09
+[manipulate-12] [INFO] [1797192804.924128442] [moveit_4043168087.moveit.ros.move_group_interface]: MoveGroup action client/server ready
+[manipulate-12] [INFO] [1797192804.924918201] [moveit_4043168087.moveit.ros.move_group_interface]: Planning request accepted
+[move_group-7] [INFO] [1797192804.924473498] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[move_group-7] [INFO] [1797192804.924840484] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-7] [INFO] [1797192804.927491541] [move_group.moveit.moveit.ros.move_group.move_action]: Planning request received for MoveGroup action. Forwarding to planning pipeline.
+[move_group-7] [WARN] [1797192804.928292534] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: It looks like the planning volume was not specified.
+[move_group-7] [INFO] [1797192804.928651952] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'arm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-7] [INFO] [1797192804.928757866] [move_group]: Calling Planner 'OMPL'
+[move_group-7] [INFO] [1797192804.940994714] [move_group.moveit.moveit.ros.move_group.move_action]: Motion plan was computed successfully.
+[manipulate-12] [INFO] [1797192804.941788099] [moveit_4043168087.moveit.ros.move_group_interface]: Planning request complete!
+[manipulate-12] [INFO] [1797192804.941982086] [moveit_4043168087.moveit.ros.move_group_interface]: time taken to generate plan: 0.0120176 seconds
+[manipulate-12] [INFO] [1797192804.942295006] [manipulate]: planning,carry,18.246200,1
+[manipulate-12] [INFO] [1797192804.946520992] [manipulate]: trajectory,carry,2.0242,13,1.10183,8.38955,6.41885e-30,436.109,0.170287,0.75,2,1.10183,2.42186,0,10.4912,0.58989,0.75,0
+[gz-1] [INFO] [1797192804.947137711] [arm_controller]: Received new action goal
+[gz-1] [INFO] [1797192804.947194429] [arm_controller]: Accepted new action goal
+[gz-1] [INFO] [1797192807.376028506] [arm_controller]: Goal reached, success!
+[manipulate-12] [INFO] [1797192807.398686330] [manipulate]: tracking,carry,2451.9,48,0.000264915,2.2724e-12,1.42106e-12
+[manipulate-12] [INFO] [1797192807.398849733] [manipulate]: grasp_aperture,carry,0.022589,0.001388
+[manipulate-12] [INFO] [1797192807.398922674] [manipulate]: lower
+[manipulate-12] [INFO] [1797192807.400221975] [manipulate]: ik,lower,0.058151,2,2.75248e-06,1.11862e-08
+[manipulate-12] [INFO] [1797192807.400330793] [manipulate]: ik,lower,0.03348,2,2.39317e-06,8.99177e-09
+[manipulate-12] [INFO] [1797192807.400376910] [manipulate]: ik,lower,0.024661,2,2.18851e-06,8.86267e-09
+[manipulate-12] [INFO] [1797192807.400413605] [manipulate]: ik,lower,0.021894,2,2.10958e-06,8.9601e-09
+[manipulate-12] [INFO] [1797192807.400458455] [manipulate]: ik,lower,0.025499,2,2.14819e-06,9.25141e-09
+[manipulate-12] [INFO] [1797192807.402672728] [manipulate]: trajectory,lower,0.37568,6,0.436409,3.60011,0.000803453,143.396,0.186171,0.75,6,0.436409,3.60011,0.000803453,143.396,0.186171,0.75,0
+[gz-1] [INFO] [1797192807.403276431] [arm_controller]: Received new action goal
+[gz-1] [INFO] [1797192807.403324468] [arm_controller]: Accepted new action goal
+[gz-1] [INFO] [1797192811.006027550] [arm_controller]: Goal reached, success!
+[manipulate-12] [INFO] [1797192811.054521451] [manipulate]: tracking,lower,3651.6,72,7.33425e-05,1.98486e-12,1.40704e-12
+[manipulate-12] [INFO] [1797192811.054769667] [manipulate]: release
+[gz-1] [INFO] [1797192811.055068520] [finger_controller]: Received new action goal
+[gz-1] [INFO] [1797192811.055138706] [finger_controller]: Accepted new action goal
+[gz-1] [INFO] [1797192811.905812268] [finger_controller]: Goal reached, success!
+[manipulate-12] [INFO] [1797192811.955981463] [manipulate]: retreat
+[manipulate-12] [INFO] [1797192811.956844618] [manipulate]: ik,retreat,0.055338,2,2.17523e-06,9.33101e-09
+[manipulate-12] [INFO] [1797192811.956949425] [manipulate]: ik,retreat,0.023805,2,2.10872e-06,9.03096e-09
+[manipulate-12] [INFO] [1797192811.957006721] [manipulate]: ik,retreat,0.019287,2,2.15971e-06,8.9222e-09
+[manipulate-12] [INFO] [1797192811.957069274] [manipulate]: ik,retreat,0.019501,2,2.33252e-06,9.0317e-09
+[manipulate-12] [INFO] [1797192811.957151435] [manipulate]: ik,retreat,0.020923,2,2.64747e-06,9.43013e-09
+[manipulate-12] [INFO] [1797192811.958458158] [manipulate]: trajectory,retreat,0.426092,6,0.436419,2.4649,0.000803331,953.077,0.271914,1.6,6,0.436419,2.4649,0.000803331,953.077,0.271914,1.6,0
+[gz-1] [INFO] [1797192811.958835005] [arm_controller]: Received new action goal
+[gz-1] [INFO] [1797192811.958896886] [arm_controller]: Accepted new action goal
+[gz-1] [INFO] [1797192814.426055896] [arm_controller]: Goal reached, success!
+[manipulate-12] [INFO] [1797192814.459919299] [manipulate]: tracking,retreat,2501.23,49,0.000107936,2.17071e-12,1.36573e-12
+[manipulate-12] [INFO] [1797192814.460183609] [manipulate]: home
+[manipulate-12] [INFO] [1797192814.461016816] [moveit_4043168087.moveit.ros.move_group_interface]: MoveGroup action client/server ready
+[move_group-7] [INFO] [1797192814.461305349] [move_group.moveit.moveit.ros.move_group.move_action]: MoveGroupMoveAction: Received request
+[manipulate-12] [INFO] [1797192814.461635972] [moveit_4043168087.moveit.ros.move_group_interface]: Planning request accepted
+[move_group-7] [INFO] [1797192814.461651130] [move_group.moveit.moveit.ros.move_group.move_action]: executing..
+[move_group-7] [INFO] [1797192814.466884381] [move_group.moveit.moveit.ros.move_group.move_action]: Planning request received for MoveGroup action. Forwarding to planning pipeline.
+[move_group-7] [WARN] [1797192814.467170646] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: It looks like the planning volume was not specified.
+[move_group-7] [INFO] [1797192814.467417334] [move_group.moveit.moveit.planners.ompl.model_based_planning_context]: Planner configuration 'arm[RRTConnect]' will use planner 'geometric::RRTConnect'. Additional configuration parameters will be set when the planner is constructed.
+[move_group-7] [INFO] [1797192814.467477658] [move_group]: Calling Planner 'OMPL'
+[move_group-7] [INFO] [1797192814.490629226] [move_group.moveit.moveit.ros.move_group.move_action]: Motion plan was computed successfully.
+[manipulate-12] [INFO] [1797192814.491036187] [moveit_4043168087.moveit.ros.move_group_interface]: Planning request complete!
+[manipulate-12] [INFO] [1797192814.491596527] [moveit_4043168087.moveit.ros.move_group_interface]: time taken to generate plan: 0.0229025 seconds
+[manipulate-12] [INFO] [1797192814.491720319] [manipulate]: planning,home,30.808855,1
+[manipulate-12] [INFO] [1797192814.497642221] [manipulate]: trajectory,home,4.48745,25,2.24182,13.32,2.37315e-30,2863.21,0.288387,1.6,2,2.24182,3.04867,0,13.7399,1.26,1.27262,0
+[gz-1] [INFO] [1797192814.498212211] [arm_controller]: Received new action goal
+[gz-1] [INFO] [1797192814.498256100] [arm_controller]: Accepted new action goal
+[gz-1] [INFO] [1797192817.556249023] [arm_controller]: Goal reached, success!
+[manipulate-12] [INFO] [1797192817.599848491] [manipulate]: tracking,home,3101.98,61,0.000438271,4.48597e-12,1.28261e-12
+[manipulate-12] [INFO] [1797192817.600112718] [manipulate]: verify
+[manipulate-12] [INFO] [1797192817.625258077] [manipulate]: placement,0.004092,-0.001000
+[manipulate-12] [INFO] [1797192817.625338619] [manipulate]: task,success,23852.475761
+[manipulate-12] [INFO] [1797192817.625377545] [manipulate]: succeeded
+[gz-1] [INFO] [1797192820.029246675] [arm_controller]: Received new action goal
+[gz-1] [ERROR] [1797192820.029339436] [arm_controller]: Joints on incoming trajectory don't match the controller joints.
+[manipulate-12] [INFO] [1797192820.281749244] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rviz2-13] [INFO] [1797192820.281746661] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-6] [INFO] [1797192820.281816589] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-5] [INFO] [1797192820.281800224] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-3] [INFO] [1797192820.282315286] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1797192820.282391118] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[move_group-7] [INFO] [1797192820.282575956] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rviz2-13] [WARN] [1797192820.293969162] [interactive_marker_display_96866126060848]: Server not available while running, resetting
+[move_group-7] [INFO] [1797192820.330561391] [move_group.moveit.moveit.ros.moveit_cpp]: Deleting MoveItCpp
+[move_group-7] Stack trace (most recent call last):
+[move_group-7] #15   Object "/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2", at 0xffffffffffffffff, in
+[move_group-7] #14   Object "[wsl-user-home]/.cache/vision-arm-dependencies/prefix/opt/ros/jazzy/lib/moveit_ros_move_group/move_group", at 0x5ea62c10ea14, in _start
+[move_group-7] #13   Object "/usr/lib/x86_64-linux-gnu/libc.so.6", at 0x797176a2a28a, in __libc_start_main
+[move_group-7] #12   Object "/usr/lib/x86_64-linux-gnu/libc.so.6", at 0x797176a2a1c9, in
+[move_group-7] #11   Object "[wsl-user-home]/.cache/vision-arm-dependencies/prefix/opt/ros/jazzy/lib/moveit_ros_move_group/move_group", at 0x5ea62c10d509, in main
+[move_group-7] #10   Object "[wsl-user-home]/.cache/vision-arm-dependencies/prefix/opt/ros/jazzy/lib/moveit_ros_move_group/move_group", at 0x5ea62c110129, in
+[move_group-7] #9    Object "[wsl-user-home]/.cache/vision-arm-dependencies/prefix/opt/ros/jazzy/lib/libmoveit_cpp.so.2.12.4", at 0x7971777aead0, in moveit_cpp::MoveItCpp::~MoveItCpp()
+[move_group-7] #8    Object "[wsl-user-home]/.cache/vision-arm-dependencies/prefix/opt/ros/jazzy/lib/libmoveit_cpp.so.2.12.4", at 0x7971777ae989, in
+[move_group-7] #7    Object "[wsl-user-home]/.cache/vision-arm-dependencies/prefix/opt/ros/jazzy/lib/libmoveit_trajectory_execution_manager.so.2.12.4", at 0x797176cdd4ba, in trajectory_execution_manager::TrajectoryExecutionManager::~TrajectoryExecutionManager()
+[move_group-7] #6    Object "[wsl-user-home]/.cache/vision-arm-dependencies/prefix/opt/ros/jazzy/lib/libmoveit_trajectory_execution_manager.so.2.12.4", at 0x797176cef615, in
+[move_group-7] #5    Object "/opt/ros/jazzy/lib/librclcpp.so", at 0x797177356dd4, in rclcpp::Node::~Node()
+[move_group-7] #4    Object "/opt/ros/jazzy/lib/librclcpp.so", at 0x797177300295, in
+[move_group-7] #3    Object "/opt/ros/jazzy/lib/librclcpp.so", at 0x797177355fa0, in
+[move_group-7] #2    Object "/opt/ros/jazzy/lib/librclcpp.so", at 0x797177355ee3, in rclcpp::node_interfaces::NodeBase::~NodeBase()
+[move_group-7] #1    Object "/opt/ros/jazzy/lib/librclcpp.so", at 0x797177300359, in
+[move_group-7] #0    Object "/opt/ros/jazzy/lib/librclcpp.so", at 0x797177304499, in rclcpp::CallbackGroup::~CallbackGroup()
+[move_group-7] Segmentation fault (Address not mapped to object [0x7971581adda0])
+[rviz2-13]
+[rviz2-13] >>> [rcutils|error_handling.c:108] rcutils_set_error_state()
+[rviz2-13] This error state is being overwritten:
+[rviz2-13]
+[rviz2-13]   'rcl node's context is invalid, at ./src/rcl/node.c:404'
+[rviz2-13]
+[rviz2-13] with this new error message:
+[rviz2-13]
+[rviz2-13]   'publisher's context is invalid, at ./src/rcl/publisher.c:423'
+[rviz2-13]
+[rviz2-13] rcutils_reset_error() should be called after error handling to avoid this.
+[rviz2-13] <<<
+[rviz2-13] [INFO] [1797192820.390722099] [moveit_3967141196.moveit.ros.planning_scene_monitor]: Stopping planning scene monitor
+[INFO] [static_transform_publisher-6]: process has finished cleanly [pid 439]
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 436]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 438]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 435]
+[INFO] [manipulate-12]: process has finished cleanly [pid 445]
+[INFO] [localize-11]: process has finished cleanly [pid 444]
+[gz-1] [INFO] [1797192820.546492334] [controller_manager.pal_statistics]: Async messages lost 0
+[gz-1] [INFO] [1797192820.546571488] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[gz-1] [INFO] [1797192820.548710664] [controller_manager.pal_statistics]: Async messages lost 0
+[gz-1] [INFO] [1797192820.548732390] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[INFO] [rviz2-13]: process has finished cleanly [pid 446]
+[INFO] [gz-1]: process has finished cleanly [pid 434]
+[ERROR] [move_group-7]: process has died [pid 440, exit code -11, cmd '[wsl-user-home]/.cache/vision-arm-dependencies/prefix/opt/ros/jazzy/lib/moveit_ros_move_group/move_group --ros-args --params-file /tmp/launch_params_6gb_vai6 --params-file /tmp/launch_params_gzk5xgon --params-file /tmp/launch_params_7wi3fxe2 --params-file /tmp/launch_params_kxjo1u27'].

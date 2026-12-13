@@ -1,0 +1,4 @@
+{"wall_s": 766.733883888, "state": "idle"}
+{"wall_s": 774.77425792, "state": "running"}
+{"wall_s": 774.857439691, "state": "detect"}
+{"wall_s": 786.870557706, "state": "failed: detect: Timed out waiting for a fresh camera detection"}

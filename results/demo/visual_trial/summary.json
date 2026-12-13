@@ -1,0 +1,20 @@
+{
+  "status": "succeeded",
+  "elapsed_wall_s": 34.76757190600006,
+  "frames": 406,
+  "joint_messages": 2708,
+  "initial_ground_truth": {
+    "xyz_m": [
+      0.46,
+      -0.16,
+      0.2949990841954761
+    ]
+  },
+  "final_ground_truth": {
+    "xyz_m": [
+      0.46842935035031913,
+      0.2233067348986661,
+      0.29499918314756
+    ]
+  }
+}

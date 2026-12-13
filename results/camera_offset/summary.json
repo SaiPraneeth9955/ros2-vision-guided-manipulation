@@ -1,0 +1,20 @@
+{
+  "status": "camera_probe",
+  "elapsed_wall_s": 10.722268780999997,
+  "frames": 130,
+  "joint_messages": 0,
+  "initial_ground_truth": {
+    "xyz_m": [
+      0.4,
+      -0.235,
+      0.2949990841954761
+    ]
+  },
+  "final_ground_truth": {
+    "xyz_m": [
+      0.4,
+      -0.235,
+      0.2949990841954761
+    ]
+  }
+}

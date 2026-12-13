@@ -1,0 +1,4 @@
+{"wall_s": 1164.297177333, "state": "idle"}
+{"wall_s": 1172.445092171, "state": "running"}
+{"wall_s": 1172.533074834, "state": "detect"}
+{"wall_s": 1172.568609465, "state": "failed: detect: Perceived cube is outside the configured pick region"}

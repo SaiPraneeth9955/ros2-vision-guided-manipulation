@@ -1,0 +1,3 @@
+{"wall_s": 465.808517191, "state": "idle"}
+{"wall_s": 473.802287845, "state": "running"}
+{"wall_s": 514.863248073, "state": "failed: initialize: Controller or planning scene unavailable"}

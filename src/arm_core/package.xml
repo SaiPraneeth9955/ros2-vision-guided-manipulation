@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>arm_core</name>
+  <version>0.1.0</version>
+  <description>Kinematics, rigid-body dynamics and constrained motion refinement for a 6-DOF arm.</description>
+  <maintainer email="maintainers@example.org">Project maintainers</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>eigen</depend>
+  <depend>urdf</depend>
+  <depend>kdl_parser</depend>
+  <depend>orocos_kdl_vendor</depend>
+  <test_depend>xacro</test_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
